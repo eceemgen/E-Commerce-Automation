@@ -27,8 +27,6 @@ public class RegressionTest extends BaseTest {
         mainPage.clickContButton();
         mainPage.signOutAccount();
         mainPage.signInAccount();
-
-
         mainPage.searchProducts();
         Assert.assertTrue(mainPage.verifyProducts());
         mainPage.getProductDetails();
